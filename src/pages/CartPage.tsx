@@ -93,7 +93,8 @@ export function CartPage() {
                 Очистить корзину
               </button>
               <button
-                type="button"
+                  type="button"
+                  data-testid="makeOrderButton"
                 className="cart-summary__order"
                 onClick={handleOrderClick}
                 disabled={state.items.length === 0}>
