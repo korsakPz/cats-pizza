@@ -47,6 +47,7 @@ export function Header({ onCartClick }: HeaderProps) {
           {isAuthenticated ? (
             <button
               type="button"
+              data-testid="signOutButton"
               className="auth__link"
               onClick={logout}
               style={{ background: 'none', border: 'none', padding: 0 }}>
@@ -55,6 +56,7 @@ export function Header({ onCartClick }: HeaderProps) {
           ) : (
             <button
               type="button"
+              data-testid="signInButton"
               className="auth__link"
               onClick={() => openAuthModal()}
               style={{ background: 'none', border: 'none', padding: 0 }}>
